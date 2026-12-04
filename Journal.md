@@ -14,4 +14,5 @@ Soo this is my first ever hardware project. It's a MIDI keyboard that can play s
 - Made the PCB (added a silkscreen, routed the traces, added a ground plane)
 - Misc note: Efficiently routing PCB's are very hard. I had to add a LOT of vias even for a basic board like mine T-T
 - I got a really cool looking 3D Model of it tho! (Have to add the 3d models of the components)
+ㅤ
 ![PCB](Pictures/PCB.png)
