@@ -421,7 +421,7 @@
 			(uuid "a32f8f42-47cb-4e05-927e-ae0799f7b4fd")
 		)
 		(embedded_fonts no)
-		(model "${HACKCLUB_3DMODEL_DIR}/Kailh Choc Low Profile Switch.step"
+		(model "C:/Users/Admin/OneDrive/Hack Club/Pancake-Soundboard/Hackclub-KiCad-Libraries-main/3D models/Kailh Choc Low Profile Switch.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -990,15 +990,15 @@
 			(uuid "979a7d13-5e40-4f5d-a807-594fcdd0857b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Rotary_Encoder.3dshapes/RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm.step"
+		(model "C:/Users/Admin/OneDrive/Hack Club/Pancake-Soundboard/Hackclub-KiCad-Libraries-main/3D models/EC11 Rotary Encoder.STEP"
 			(offset
-				(xyz 0 0 0)
+				(xyz 7 -2 0)
 			)
 			(scale
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -90 -0 -90)
 			)
 		)
 	)
@@ -1870,7 +1870,7 @@
 			(uuid "096d5eb7-43f4-4b8b-9b9a-79ddb6ef5fc0")
 		)
 		(embedded_fonts no)
-		(model "${HACKCLUB_3DMODEL_DIR}/Seeed Studio XIAO-ESP32-C3.step"
+		(model "C:/Users/Admin/OneDrive/Hack Club/Pancake-Soundboard/Hackclub-KiCad-Libraries-main/3D models/Seeed Studio XIAO-ESP32-C3.step"
 			(offset
 				(xyz 6.1 -1.8 0)
 			)
