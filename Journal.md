@@ -16,3 +16,4 @@ Soo this is my first ever hardware project. It's a MIDI keyboard that can play s
 - I got a really cool looking 3D Model of it tho! (Have to add the 3d models of the components)
 ㅤ
 ![PCB](Pictures/PCB.png)
+<img src="Pictures/PCB.png" alt="Screenshot" width="30%">
