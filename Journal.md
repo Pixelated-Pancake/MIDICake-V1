@@ -51,11 +51,10 @@ Soo this is my first ever hardware project. It's a MIDI keyboard that can play s
 - Ok so might change my mind about the firmware
 - RENDERED STUFF THO AND ITS SOOOO COOOL MY FIRST RENDER YAYAYAYAYAY
 <br><br>
-<img src="Pictures/BlenderAngled.png" alt="PCB" width="30%">
-<img src="Pictures/BlenderTop.png" alt="PCB" width="30%">
+<img src="Pictures/BlenderAngled.png" alt="PCB" width="30%"> <img src="Pictures/BlenderTop.png" alt="PCB" width="30%">
 <br><br>
 - I had a HARD time rendering it and it didnt exactly turn out how it was supposed to buuuut for a first time render its pretty cool! 
-- HUGE thanks to @b0b12345678 on Discord ([Gugu](https://hackclub.enterprise.slack.com/team/U0C45BYHAQ6) on Slack) for helping me render this
+- HUGE thanks to @b0b12345678 on Discord - (https://hackclub.enterprise.slack.com/team/U0C45BYHAQ6 on Slack) for helping me render this
 - I recorded like 1.5h of failed renders cuz some plugins refused to work - had to downgrade blender to an older version just for this to work loll.
 - Pretty cool day, I logged 2.2h after coming back from school
 - This should be done honestly. Gotta 3D Model the keycaps anddd organise this GitHub repo anddd should be good to go after writing the readme
