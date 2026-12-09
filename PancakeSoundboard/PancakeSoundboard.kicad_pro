@@ -524,9 +524,9 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "C:/Users/Admin/Downloads/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../../../../Downloads/PancakeSoundboard.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
