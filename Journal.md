@@ -7,7 +7,7 @@ Soo this is my first ever hardware project. It's a MIDI keyboard that can play s
 - Total cost: $26.18 incl shipping from JLPCB, or $31.73 if the PCB is ordered from Robu.in
 - Difficulty: As a first beginner project, it was not tooo bad but a REALLY fun learning experience :>
 - Version: V1
-- Notes: 
+- Notes: Date format is DD/MM/YYYY
 
 ### 02 / 12 / 2026
 - Started making this! I'm following [Fabricate's MIDI Keyboard tutorial](https://fabricate.hackclub.com/docs/guides-midi-keypad)
@@ -24,7 +24,7 @@ Soo this is my first ever hardware project. It's a MIDI keyboard that can play s
 - Misc note: Efficiently routing PCB's are very hard. I had to add a LOT of vias even for a basic board like mine T-T
 - I got a really cool looking 3D Model of it tho! (Have to add the 3d models of the components)
 <br><br>
-<img src="Pictures/PCB.png" alt="PCB" width="30%">
+<img src="Pictures/PCB.png" alt="PCB" width="40%">
 
 ### 04 / 12 / 2026
 - Did some styling changes to this Journal
@@ -44,17 +44,20 @@ Soo this is my first ever hardware project. It's a MIDI keyboard that can play s
 - Total for this (for now) comes out to around $22
 - Gotta find keycaps and a knob for the rotary encoder (might 3d model em)
 <br><br>
-<img src="Pictures/PCBFinal.png" alt="PCB" width="30%">
+<img src="Pictures/PCBFinal.png" alt="PCB" width="40%">
 
 ### 09 / 12 / 2026
 - Downloaded the adafruit libraries for firmware
 - Ok so might change my mind about the firmware
 - RENDERED STUFF THO AND ITS SOOOO COOOL MY FIRST RENDER YAYAYAYAYAY
 <br><br>
-<img src="Pictures/BlenderAngled.png" alt="PCB" width="30%"> <img src="Pictures/BlenderTop.png" alt="PCB" width="30%">
+<img src="Pictures/BlenderAngled.png" alt="PCB" width="40%"> <img src="Pictures/BlenderTop.png" alt="PCB" width="40%">
 <br><br>
+
 - I had a HARD time rendering it and it didnt exactly turn out how it was supposed to buuuut for a first time render its pretty cool! 
-- HUGE thanks to @b0b12345678 on Discord - (https://hackclub.enterprise.slack.com/team/U0C45BYHAQ6 on Slack) for helping me render this
+- HUGE thanks to @b0b12345678 on Discord ([Gugu](https://hackclub.enterprise.slack.com/team/U0C45BYHAQ6) on Slack) for helping me render this!
 - I recorded like 1.5h of failed renders cuz some plugins refused to work - had to downgrade blender to an older version just for this to work loll.
 - Pretty cool day, I logged 2.2h after coming back from school
 - This should be done honestly. Gotta 3D Model the keycaps anddd organise this GitHub repo anddd should be good to go after writing the readme
+
+### 10 / 12 / 2026
