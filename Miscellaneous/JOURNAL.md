@@ -85,5 +85,8 @@ Soo this is my first ever hardware project. It's a MIDI keyboard that can play s
 <img src="Pictures/JunkFiles.png" alt="PCB" width="40%">
 <br><br>
 
+- Got some renders of the PCB without components
+- I wanna make a zine 0_0
+
 ---
 
