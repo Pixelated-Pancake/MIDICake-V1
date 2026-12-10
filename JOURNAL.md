@@ -5,7 +5,7 @@ This is my first ever hardware project!! It's a MIDI keyboard that can play soun
 ---
 
 # Specs and Misc
-- Time tracked (lapse + hackatime): 
+- Time tracked (lapse + hackatime): 9.4h 
 - Total cost: $26.18 incl shipping from JLPCB, or $31.73 if the PCB is ordered from Robu.in
 - Difficulty: As a first beginner project, it was not tooo bad but a REALLY fun learning experience :> (even if the rendering refused to work so many times)
 - Version: V1
