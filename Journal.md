@@ -9,6 +9,7 @@ Soo this is my first ever hardware project. It's a MIDI keyboard that can play s
 - Version: V1
 - Notes: Date format is DD/MM/YYYY
 
+
 ### 02 / 12 / 2026
 - Started making this! I'm following [Fabricate's MIDI Keyboard tutorial](https://fabricate.hackclub.com/docs/guides-midi-keypad)
 - Set up Github Desktop, VSCode, and Kicad (10.0)
