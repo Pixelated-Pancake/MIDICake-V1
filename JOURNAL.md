@@ -85,9 +85,9 @@ This is my first ever hardware project!! It's a MIDI keyboard that can play soun
 ### 10 / 12 / 2026
 - Cleaned up a lot of files - It was pretty junked up
 - Deleted a lot of temp files like this one
-<br><br>
+<br>
 <img src="Pictures/JunkFiles.png" alt="PCB" width="40%">
-<br><br>
+<br>
 
 - Got some renders of the PCB without components
 - I wanna make a zine 0_0

@@ -5,6 +5,10 @@ A MIDI Keyboard made using [Fabricate's](https://fabricate.hackclub.com/docs/gui
 
 <br>
 
+[![View PCB on KiCanvas](https://hack.club)](https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2FPixelated-Pancake%2FMIDICake-V1%2Fblob%2Fmain%2FPCB%2520and%2520Schematic%2FPancakeSoundboard.kicad_pro)
+
+<br>
+
 ## I. Basic Information
 
 - This is a [MIDI Keyboard](https://en.wikipedia.org/wiki/MIDI_keyboard) that I'm planning to use as a soundboard for random audio clips that I have laying around
