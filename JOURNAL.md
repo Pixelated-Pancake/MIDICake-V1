@@ -1,18 +1,17 @@
 ![Banner](Pictures/BannerV2.png)
 <br>
----
-
-# Midicake V1 <br>
 This is my first ever hardware project!! It's a MIDI keyboard that can play sound effects on your computer / device that you plug it into :D
 
 ---
 
 # Specs and Misc
-- Time tracked (lapse + hackatime):
+- Time tracked (lapse + hackatime): 
 - Total cost: $26.18 incl shipping from JLPCB, or $31.73 if the PCB is ordered from Robu.in
 - Difficulty: As a first beginner project, it was not tooo bad but a REALLY fun learning experience :> (even if the rendering refused to work so many times)
 - Version: V1
 - Notes: Date format is DD/MM/YYYY
+- I'd LOVE to hear what you think about this! DM me on [Slack](https://hackclub.enterprise.slack.com/team/U0BQTTC3L73) with feedback / suggestions!
+- Side note since this is my first hardware project I'm gonna have to buy the essentials like a soldering iron and stuff lol
 
 ---
 
@@ -93,6 +92,7 @@ This is my first ever hardware project!! It's a MIDI keyboard that can play soun
 - Got some renders of the PCB without components
 - I wanna make a zine 0_0
 - Made a cool looking banner (added it to the top of the README and this journal!)
+- Wrote the readme!
 
 ---
 

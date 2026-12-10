@@ -3,19 +3,17 @@
 # MIDICake V1 
 A MIDI Keyboard made using [Fabricate's](https://fabricate.hackclub.com/docs/guides-midi-keypad) MIDI Keyboard guide. Also my first ever hardware project!!
 
-<br><br>
+<br>
 
 ## I. Basic Information
 
 - This is a [MIDI Keyboard](https://en.wikipedia.org/wiki/MIDI_keyboard) that I'm planning to use as a soundboard for random audio clips that I have laying around
 - It was a super fun experience!! Check out the [Journal.md](JOURNAL.md) file I wrote for this!! It's not SUUUPER detailed but I like it. I fear I am becoming a documentation nerd (which may be a good or bad thing-)
 - This MIDI Keyboard (Which I'm going to refer to as "The MIDICake" from now on) has a rotary encoder knob, 3 mechanical switches, and 6 capacitive touch pads which can be programmed to do literally anything-
-- Here's some cool pics of the render!
+- Here's some cool pics of the render! <br><br>
+<img src="Pictures/BlenderAngled.png" alt="PCB" width="40%"> <img src="Pictures/BlenderTop.png" alt="PCB" width="40%">
+
 <br>
-
-    <img src="Pictures/BlenderAngled.png" alt="PCB" width="40%"> <img src="Pictures/BlenderTop.png" alt="PCB" width="40%">
-
-<br><br>
 
 ## II. Tech Stack
 
@@ -26,7 +24,7 @@ A MIDI Keyboard made using [Fabricate's](https://fabricate.hackclub.com/docs/gui
     - (Prospective) QMK Firmware which is gonna be pushed through the (currently empty) [main.py](Firmware/main.py) file
 - Overall a pretty basic tech stack but it gets the job done.
 
-<br><br>
+<br>
 
 ## III. Fabrication 
 - Relatively easy ngl. Head over to the [BOM PDF](Miscellaneous/BOM.pdf) and check out the parts there
@@ -35,11 +33,10 @@ A MIDI Keyboard made using [Fabricate's](https://fabricate.hackclub.com/docs/gui
 - Note: The prices shown in the BOM are NOT for ENIG finishes. They are for HASL Lead free finishes.
 - The PCB's that arrive when you order them should look like this (Left: Top View, Right: Bottom View)<br><br>
 <img src="Pictures/TopRenderRAW.png" alt="PCB" width="40%"> <img src="Pictures/BottomRenderRAW.png" alt="PCB" width="40%">
-<br>
 
 - Then go ahead and order the components from wherever youd like, and solder them on :D
 
-<br><br>
+<br>
 
 ## IV. Problems, processes, and postulations
 - Yes I made sure everything started with p-
@@ -48,12 +45,12 @@ A MIDI Keyboard made using [Fabricate's](https://fabricate.hackclub.com/docs/gui
 - That's pretty much it. I spent a *lot* of time on this - Since its my first time I didnt really know how any of this worked.
 - Hopefully future hardware projects wont take soooo long lol
 
-<br><br>
+<br>
 
 ## V. AI Disclosure
 - I didnt use any AI for the designing part. I used it for stuff like figuring out how to render properly, use markdown links on this readme / the journal, and for sanity checks for the schematic and PCB.
 
-<br><br>
+<br>
 
 
 ## VI. BOM
@@ -68,3 +65,9 @@ A MIDI Keyboard made using [Fabricate's](https://fabricate.hackclub.com/docs/gui
 
 | Total Cost | $26.20 |
 | :---: | :---: |
+
+<br>
+
+## VII. Misc Notes
+- About the CAD models for the keycaps, I can't seem to find reliable dimensions for the keycaps or the EC11 Rotary Encoder (The one on my BOM is a slightly different version than the CAD models on my PCB)
+- Firmware is also something I need to do once I recieve all the parts to build this project.
