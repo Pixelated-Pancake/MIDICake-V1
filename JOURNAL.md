@@ -1,18 +1,22 @@
 ![Banner](Pictures/BannerV2.png)
 <br>
+---
 
-# Midicake V1
-
-Soo this is my first ever hardware project. It's a MIDI keyboard that can play sound effects on your computer / device that you plug it into.
+# Midicake V1 <br>
+This is my first ever hardware project!! It's a MIDI keyboard that can play sound effects on your computer / device that you plug it into :D
 
 ---
 
-## Specs and Misc
+# Specs and Misc
 - Time tracked (lapse + hackatime):
 - Total cost: $26.18 incl shipping from JLPCB, or $31.73 if the PCB is ordered from Robu.in
 - Difficulty: As a first beginner project, it was not tooo bad but a REALLY fun learning experience :> (even if the rendering refused to work so many times)
 - Version: V1
 - Notes: Date format is DD/MM/YYYY
+
+---
+
+# Journal
 
 ---
 
@@ -71,8 +75,6 @@ Soo this is my first ever hardware project. It's a MIDI keyboard that can play s
 <img src="Pictures/BlenderAngled.png" alt="PCB" width="40%"> <img src="Pictures/BlenderTop.png" alt="PCB" width="40%">
 <br><br>
 
----
-
 - I had a HARD time rendering it and it didnt exactly turn out how it was supposed to buuuut for a first time render its pretty cool! 
 - HUGE thanks to @b0b12345678 on Discord ([Gugu](https://hackclub.enterprise.slack.com/team/U0C45BYHAQ6) on Slack) for helping me render this!
 - I recorded like 1.5h of failed renders cuz some plugins refused to work - had to downgrade blender to an older version just for this to work loll.
@@ -84,7 +86,7 @@ Soo this is my first ever hardware project. It's a MIDI keyboard that can play s
 ### 10 / 12 / 2026
 - Cleaned up a lot of files - It was pretty junked up
 - Deleted a lot of temp files like this one
-<br><Br>
+<br><br>
 <img src="Pictures/JunkFiles.png" alt="PCB" width="40%">
 <br><br>
 
