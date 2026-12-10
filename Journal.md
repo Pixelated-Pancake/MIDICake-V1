@@ -12,12 +12,14 @@ Soo this is my first ever hardware project. It's a MIDI keyboard that can play s
 
 ### 02 / 12 / 2026
 - Started making this! I'm following [Fabricate's MIDI Keyboard tutorial](https://fabricate.hackclub.com/docs/guides-midi-keypad)
-- Set up Github Desktop, VSCode, and Kicad (10.0)
+- Set up Github Desktop, VSCode, Blender 5.0.1 (Rendering) and Kicad (10.0)
 - Made the schematic! Here's a pic: 
 <br><br>
 <img src="Pictures/Schematic.png" alt="Sch" width="40%">
 
 - I also had some ideas on what to add for the V2 of this design, which I'll add in a list somewhere.
+
+---
 
 ### 03 / 12 / 2026
 - Added all the footprints and updated them on the PCB editor
