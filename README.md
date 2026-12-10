@@ -1,4 +1,4 @@
-![Banner](pictures/BannerV2.png)
+![Banner](Pictures/BannerV2.png)
 
 # Pancake-Soundboard
 Soundboard (MIDI Keyboard for sound effects)
