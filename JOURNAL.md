@@ -1,3 +1,6 @@
+![Banner](Pictures/BannerV2.png)
+<br>
+
 # Midicake V1
 
 Soo this is my first ever hardware project. It's a MIDI keyboard that can play sound effects on your computer / device that you plug it into.
@@ -87,6 +90,7 @@ Soo this is my first ever hardware project. It's a MIDI keyboard that can play s
 
 - Got some renders of the PCB without components
 - I wanna make a zine 0_0
+- Made a cool looking banner (added it to the top of the README and this journal!)
 
 ---
 
