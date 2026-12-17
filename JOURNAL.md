@@ -9,6 +9,7 @@ This is my first ever hardware project!! It's a MIDI keyboard that can play soun
 - Total cost: $26.18 incl shipping from JLPCB, or $31.73 if the PCB is ordered from Robu.in
 - Difficulty: As a first beginner project, it was not tooo bad but a REALLY fun learning experience :> (even if the rendering refused to work so many times)
 - Version: V1
+- YSWS that I Submitted this to: Phantom 
 - Notes: Date format is DD/MM/YYYY
 - I'd LOVE to hear what you think about this! DM me on [Slack](https://hackclub.enterprise.slack.com/team/U0BQTTC3L73) with feedback / suggestions!
 - Side note since this is my first hardware project I'm gonna have to buy the essentials like a soldering iron and stuff lol
